@@ -1,0 +1,19 @@
+import inspect
+import requests
+print(inspect.ismodule(requests))
+
+
+import inspect
+import requests
+print(inspect.isclass(requests))
+
+
+import inspect
+import requests
+print(inspect.isfunction(requests))
+
+
+import inspect
+import requests
+print(inspect.getmodule(requests.get))
+print(inspect.getmodule(list))
